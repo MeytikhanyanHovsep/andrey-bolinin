@@ -1,0 +1,1222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="home.css">
+    <title>Интенсив подготовки разработчиков BACKEND BOOTCAMP</title>
+    <!-- SEO-->
+    <meta property="og:title" content="Интенсив подготовки разработчиков BACKEND BOOTCAMP">
+    <meta property="og:description"
+        content="Узнаете, как с нуля за 4-6 месяца стать востребованным профи без сильных технических навыков и профильного вузовского образования">
+    <!-- Yandex.Metrika counter -->
+    <script type="text/javascript">
+        (function (m, e, t, r, i, k, a) {
+            m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments) };
+            m[i].l = 1 * new Date();
+            for (var j = 0; j < document.scripts.length; j++) { if (document.scripts[j].src === r) { return; } }
+            k = e.createElement(t), a = e.getElementsByTagName(t)[0], k.async = 1, k.src = r, a.parentNode.insertBefore(k, a)
+        })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=105909721', 'ym');
+
+        ym(105909721, 'init', { ssr: true, webvisor: true, clickmap: true, ecommerce: "dataLayer", accurateTrackBounce: true, trackLinks: true });
+    </script>
+    <noscript>
+        <div><img src="https://mc.yandex.ru/watch/105909721" style="position:absolute; left:-9999px;" alt="" /></div>
+    </noscript>
+    <!-- /Yandex.Metrika counter -->
+    <!-- TikTok Pixel Code Start -->
+    <script>
+        !function (w, d, t) {
+            w.TiktokAnalyticsObject = t; var ttq = w[t] = w[t] || []; ttq.methods = ["page", "track", "identify", "instances", "debug", "on", "off", "once", "ready", "alias", "group", "enableCookie", "disableCookie", "holdConsent", "revokeConsent", "grantConsent"], ttq.setAndDefer = function (t, e) { t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))) } }; for (var i = 0; i < ttq.methods.length; i++)ttq.setAndDefer(ttq, ttq.methods[i]); ttq.instance = function (t) {
+                for (
+                    var e = ttq._i[t] || [], n = 0; n < ttq.methods.length; n++)ttq.setAndDefer(e, ttq.methods[n]); return e
+            }, ttq.load = function (e, n) {
+                var r = "https://analytics.tiktok.com/i18n/pixel/events.js", o = n && n.partner; ttq._i = ttq._i || {}, ttq._i[e] = [], ttq._i[e]._u = r, ttq._t = ttq._t || {}, ttq._t[e] = +new Date, ttq._o = ttq._o || {}, ttq._o[e] = n || {}; n = document.createElement("script")
+                    ; n.type = "text/javascript", n.async = !0, n.src = r + "?sdkid=" + e + "&lib=" + t; e = document.getElementsByTagName("script")[0]; e.parentNode.insertBefore(n, e)
+            };
+
+
+            ttq.load('D52FLKRC77U23TEO9AE0');
+            ttq.page();
+        }(window, document, 'ttq');
+    </script>
+    <!-- TikTok Pixel Code End -->
+</head>
+
+<body>
+    <header class="container">
+        <div>
+            <a href="#">
+                <h1 class="logo"><span style="color:#3673FA">PHP</span> School</h1>
+            </a>
+            <nav>
+                <ul class="nav_menu">
+                    <li>
+                        <a class="nav_link selected_link" href="#main">
+                            Главная
+                        </a>
+                    </li>
+                    <li>
+                        <a class="nav_link" href="#format">
+                            Формат
+                        </a>
+                    </li>
+                    <li>
+                        <a class="nav_link" href="#results">
+                            Результат
+                        </a>
+                    </li>
+                    <li>
+                        <a class="nav_link" href="#about">
+                            О нас
+                        </a>
+                    </li>
+                    <li>
+                        <a class="nav_link" href="#packages">
+                            Пакеты
+                        </a>
+                    </li>
+                    <li>
+                        <a class="nav_link" href="#reviews">
+                            Отзывы
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            <div class="head-items">
+
+                <a href="https://t.me/andreybolonin" class="call_button">
+                    Позвонить
+                    <img src="./images/icons/call.svg" />
+                </a>
+                <button onclick="setMenu()" class="menu-btn">
+                    <img src="./images/icons/menu.svg" />
+                </button>
+            </div>
+
+        </div>
+
+
+    </header>
+    <div class="mb-box" id="mobMenu">
+        <button onclick="setMenu()">
+            <img src="./images/icons/close.svg" alt="">
+        </button>
+        <ul class="mobile-menu">
+            <li class="mb-title">Навигация</li>
+            <li>
+                <a class="mb-link mb-selected" href="#main">
+                    Главная
+                </a>
+            </li>
+            <li>
+                <a class="mb-link" href="#format">
+                    Формат
+                </a>
+            </li>
+            <li>
+                <a class="mb-link" href="#results">
+                    Результат
+                </a>
+            </li>
+            <li>
+                <a class="mb-link" href="#about">
+                    О нас
+                </a>
+            </li>
+            <li>
+                <a class="mb-link" href="#packages">
+                    Пакеты
+                </a>
+            </li>
+            <li>
+                <a class="mb-link" href="#reviews">
+                    Отзывы
+                </a>
+            </li>
+        </ul>
+        <ul class="mobile-menu">
+            <li class="mb-title">Внешние ссылки</li>
+            <!--            <li>-->
+            <!--                <a class="mb-link selected_link" href="#">-->
+            <!--                    Бесплатный курс-->
+            <!--                </a>-->
+            <!--            </li>-->
+            <!--            <li>-->
+            <!--                <a class="mb-link selected_link" href="#">-->
+            <!--                    Недельный ИНТЕНСИВ-->
+            <!--                </a>-->
+            <!--            </li>-->
+        </ul>
+        <ul class="mobile-menu">
+            <li class="mb-title">Контакты</li>
+            <li class="mb-link">Свяжитесь в любом мессенджере</li>
+            <li class="mb-links">
+                <a href="#">
+                    <img src="./images/icons/tg-2.svg" />
+                </a>
+                <a href="#">
+                    <img src="./images/icons/tt-2.svg" />
+                </a>
+                <a href="#">
+                    <img src="./images/icons/mail-2.svg" />
+                </a>
+
+            </li>
+        </ul>
+
+    </div>
+
+    <main id="main">
+        <div class="container">
+            <div class="main_first">
+                <h3 class="main_title">
+                    Интенсив подготовки <br /> разработчиков
+                    <span style="text-transform: uppercase;">Backend BootCamp</span>
+                </h3>
+
+                <div class="main_left_box">
+                    <img src="./images/icons/star.svg" />
+                    <p>
+                        Узнаете, как с нуля за 4–6 месяцев стать востребованным профи без сильных технических навыков
+                        и профильного вузовского образования
+                    </p>
+                    <button onclick="setPopUp()">Попробовать консультацию</button>
+                </div>
+            </div>
+            <div class="main_second">
+                <div class="main_box">
+                    <span>
+                        PHP
+                    </span>
+                    <span>
+                        PostgreSQL
+                    </span>
+                    <span>
+                        Symfony
+                    </span>
+                    <span>
+                        Composer
+                    </span>
+
+                    <span>
+                        GitLab CI/CD
+                    </span>
+                </div>
+                <div class="main_right_box">
+                    <div class="main_plan_box">
+                        <div class="main_plan_1">
+                            <img src="images/icons/emoji.png" />
+                            <p>Это лучшее обучение, которое я проходил.
+                                Практическая программа с быстрым результатом!</p>
+                        </div>
+                        <div class="main_plan_bottom">
+                            <span> >300</span>
+                            <p>Довольных учеников</p>
+                        </div>
+                    </div>
+                    <div class="main_plan_box">
+                        <div class="main_plan_2">
+                            <div>
+                                <img src="images/icons/clock.svg" />
+                                <p>Время урока</p>
+                                <p>1-2 часа</p>
+                            </div>
+                            <img class="fire_image" src="./images/icons/fire.svg" />
+                        </div>
+                        <div class="main_plan_bottom">
+                            <span> 46</span>
+                            <p>Огромных лекций</p>
+                        </div>
+                    </div>
+                    <div class="main_plan_box">
+                        <div class="main_plan_3">
+                            <div>
+                                <img src="./images/icons/timer.svg" />
+                                <p>Уже через</p>
+                                <p>4 месяца</p>
+                        </div>
+                        <img class="cart_image" src="./images/icons/cart.svg" />
+                    </div>
+                    <div class="main_plan_bottom">
+                        <span> $2000</span>
+                        <p>Доход учеников</p>
+                    </div>
+                </div>
+            </div>
+    </main>
+
+    <section id="format" class="container-2 block-1 ">
+        <div>
+            <h3 class="title">Есть смысл остаться <br /> на странице если:</h3>
+            <p class="mini-text">Топ-1 профессия </p>
+        </div>
+        <div>
+            <div class="mini-block">
+                <img src="./images/icons/red-cart.svg" />
+                <p>Вы ищите для себя профессию, в которой можно быстро обучиться, адаптироваться и получить стабильный
+                    доход уже с первых месяцев работы</p>
+            </div>
+            <div class="mini-block">
+                <img src="./images/icons/earth.svg" />
+                <p>Давно мечтали войти в IT, но не знали с чего начать либо думали, что это очень сложно</p>
+            </div>
+            <div class="mini-block">
+                <img src="./images/icons/squares.svg" />
+                <p>Хотите выйти на годовой доход в 24 000 $+</p>
+            </div>
+        </div>
+    </section>
+    <section class="container-2 block-2">
+        <div>
+            <h3 class="title">Подробнее <br /> о профессии</h3>
+            <p><span style="font-weight: bold;">BACKEND-РАЗРАБОТЧИК</span> — универсальный специалист, способный решить
+                любую серверную задачу. От настройки окружения Linux-сервера до настройки CI и разработки сложных
+                многоуровневых бизнес-приложений. Спрос на Backend-разработчиков всегда превышает предложение. Средняя
+                годовая зарплата BACKEND-разработчика — 24 000$</p>
+        </div>
+        <div>
+            <div class="block-2-bottom">
+                <div>
+                    <img src="./images/icons/mouse.svg">
+                    <p>Все очень подробно</p>
+                    <p>Можно с нуля</p>
+                </div>
+                <img src="./images/icons/blue-hearth.svg">
+
+            </div>
+            <div id="my-cloud-container">
+                <div class="physics-tag">Пакетный менеджер Composer</div>
+                <div class="physics-tag">Работа с базами данных</div>
+                <div class="physics-tag">MVC-фреймворк Symfony</div>
+                <div class="physics-tag">Основы веб-разработки</div>
+                <div class="physics-tag">Полное наставничество</div>
+                <div class="physics-tag">Продающее резюме</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container-2 block-3">
+        <p class="mini-text">Что-то интересное </p>
+        <h3 class="title">Что вас ждет?</h3>
+        <p class="block-3-text">Для начала вы изучите базовые технические знания <br />Вся программа обучения построена
+            по принципу
+            «от простого к сложному»</p>
+        <div class="block-3-items">
+            <div>
+                <img src="./images/icons/education-1.svg" />
+                <p>4-6 месяцев интенсивной работы</p>
+            </div>
+            <div>
+                <img src="./images/icons/check.svg" />
+                <p>Тренера уровня Senior и менторы CTO</p>
+            </div>
+            <div>
+                <img src="./images/icons/blue-star.svg" />
+                <p>До 10 участников в группе</p>
+            </div>
+            <div>
+                <img src="./images/icons/flag.svg" />
+                <p>Полноценный боевой проект в ваше портфолио</p>
+            </div>
+            <div>
+                <img src="./images/icons/tag.svg" />
+                <p>Программа, разработанная на основе обучения военных США</p>
+            </div>
+            <div>
+                <img src="./images/icons/group.svg" />
+                <p>Тимбилдинги и трудоустройство после обучения</p>
+            </div>
+        </div>
+    </section>
+
+     <section class="container-2 block-4">
+                <div>
+                    <div class="block-4-texts">
+                        <p class="mini-text">Причины, по которым</p>
+                        <h4 class="title">Подробнее об эффективности техники <span
+                                style="color: #4782F6;">BOOTCAMP</span>
+                        </h4>
+                        <p>Это тренировочные лагеря для военных, где их готовят к тяготам реальной службы. В гражданском
+                            варианте — обучение с интенсивной программой подготовки</p>
+
+                        <button href="#" class="white-button" onclick="setPopUp()">Записаться на консультацию</butt>
+                    </div>
+                    <div class="block-4-texts">
+                        <span>Базовые технические знания</span>
+                        <span>Много практики</span>
+                        <span>Быстрый рост</span>
+                    </div>
+                </div>
+                <div>
+                    <div class="block-4-item">
+                        <div>
+                            <div class="block-4-item-texts">
+                                <span>Индивидуальный подход</span>
+                                <p>Можно с нуля</p>
+                            </div>
+                            <img src="images/icons/water.svg" />
+                        </div>
+                        <h6>Эффективность</h6>
+                        <p>Методика основана на том, что на период кемпа человек полностью погружается в процесс
+                            обучения и быстрей воспринимает информацию (как в фильме «Области тьмы»)</p>
+                    </div>
+                    <div class="block-4-item">
+                        <div>
+                            <div class="block-4-item-texts">
+                                <span>Темы уроков</span>
+                                <p>Актуальные и полезные</p>
+                            </div>
+                            <img src="images/icons/check-2.svg" />
+                        </div>
+                        <h6>Проверенность</h6>
+                        <p>Этот метод обучения активно используют в Гарварде,
+                            IT-компаниях, бизнес-проектах и программах образования</p>
+                    </div>
+                    <div class="block-4-item">
+                        <div>
+                            <div class="block-4-item-texts">
+                                <span>Программа</span>
+                                <p>Только то что востребовано на рынке</p>
+                            </div>
+                            <img src="images/icons/education-2.svg" />
+                        </div>
+                        <h6>Практичность</h6>
+                        <p>Boot Camp это 90% практики и 10% теории. Вы будете проходить обучение на практических
+                            заданиях с самого начала. Только так можно добиться сильных результатов</p>
+                    </div>
+                    <div class="block-4-item">
+                        <div>
+                            <div class="block-4-item-texts">
+                                <span>Работа с клиентами</span>
+                                <p>Сопровождение</p>
+                            </div>
+                            <img src="images/icons/location.svg" />
+                        </div>
+                        <h6>Проверка в деле</h6>
+                        <p>Для того чтобы подготовить вас к реальным боевым задачам. На 4–6й месяц вы переходите
+                            на реальный боевой проект. С реальными данными, реальными задачами но без дедлайнов
+                            по каждой задаче. Руки будут дрожать, спина будет мокрая, но «тяжело в учении, легко в бою»
+                        </p>
+                    </div>
+                </div>
+    </section>
+
+
+    <section id="results" class="container-2 block-5">
+        <h3 class="title">Что вы получите в <br /> результате?</h3>
+        <div class="block-5-first">
+            <div class="block-5-texts">
+                <h6>Наша цель - подготовить вас к новой карьере в мире IT</h6>
+                <p>Для того, чтобы вы гарантировано прошли собеседование и смогли трудоустроиться в топ IT-компанию,
+                    на протяжении обучения и с вами будут работать тренера по трудоустройству</p>
+            </div>
+            <img src="./images/icons/square-check.svg" />
+        </div>
+        <div class="block-5-items">
+            <div>
+                <p>Освоите PHP, Symfony, ORM, Linux, Git, CI, Composer, Tests</p>
+                <img src="./images/icons/apps.svg" />
+            </div>
+            <div>
+                <p>Станете востребованным Backend-разработчиком и сможете работать в ТОП-компаниях в сфере IT</p>
+                <img src="./images/icons/statistic.svg" />
+            </div>
+            <div>
+                <p>Сможете работать с международными командами, общаться с коллегами по всему миру</p>
+                <img src="./images/icons/earth.svg" />
+            </div>
+            <div>
+                <p>Получите навыки работы в команде, повысите личную эффективность, сможете стать лидером</p>
+                <img src="./images/icons/group-2.svg" />
+            </div>
+            <div>
+                <p>Сможете работать над интересными проектами и делать то, что нравится</p>
+                <img src="./images/icons/hearth.svg" />
+            </div>
+            <div>
+                <p>Будете сами выбирать комфортный для вас график работы</p>
+                <img src="./images/icons/new-chat.svg" />
+            </div>
+            <div>
+                <p>Получите возможность работать так, как удобно вам: в офисе или удалённо</p>
+                <img src="./images/icons/waterdrop-2.svg" />
+            </div>
+            <div>
+                <p>Перестанете беспокоиться о деньгах — ведь их всегда будет достаточно</p>
+                <img src="./images/icons/wallet.svg" />
+            </div>
+        </div>
+        <a target="_blank" href="program_phpschool_2025.pdf">Скачать детальную программу обучения</a>
+    </section>
+
+    <section id="about" class="container-2 block-6 ">
+
+        <h3 class="title">Кто мы и почему мы? </h3>
+        <p>Мы можем рассказать, что у нас самые уникальные методики, лучшие в мире IT-практики и что только наши ученики
+            пишут код левой рукой, а не правой как в остальных курсах. НЕТ — компот в уши лить не будем, но тебе стоит
+            присоединиться к нам, потому что:</p>
+        <div>
+            <div class="block-6-item">
+                <div>
+                    <img src="./images/icons/education.svg" />
+                    <h5>Мы сразу заставим тебя работать</h5>
+                </div>
+
+                <p>Методология построена таким образом, что мы со старта начинаем внедрять задачи в практическую
+                    отработку. На наш курс приходили моряками и предпринимателями, выходили разработчиками,
+                    а все из-за того, что мы тратили минимум времени на слова и максимум на действия.</p>
+            </div>
+            <div class="block-6-item">
+                <div>
+                    <img src="./images/icons/earth.svg" />
+                    <h5>Международная школа</h5>
+                </div>
+                <p>Формат «онлайн» подарил много возможностей нам и нашим ученикам, которые находятся В России,
+                    Казахстане, Беларуси и других странах СНГ</p>
+            </div>
+            <div class="block-6-item">
+                <div>
+                    <img src="./images/icons/check-alt.svg" />
+                    <h5>Нам интересно довести вас до результата</h5>
+                </div>
+                <p>В одну из компаний наших клиентов, банально для того, чтобы быть уверенным в том что наш клиент
+                    получил лучших разработчиков к себе в команду — адекватных профи в которых мы уверенны на 100%</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="container-2 block-7 ">
+
+        <h3 class="title">Менторы </h3>
+
+        <div>
+            <div class="block-7-item">
+                <img src="./images/mentor-1.jpg" />
+                <div>
+                    <p>Андрей Болонин</p>
+                    <ul>
+                        <li>Ментор в PHP School</li>
+                        <li>Более 10 лет в веб-разработке
+                            Обучил более 300 студентов</li>
+                    </ul>
+
+                </div>
+            </div>
+            <div class="block-7-item">
+                <img src="./images/mentor-2.jpg" />
+                <div>
+                    <p>Игорь Бондаренко</p>
+                    <ul>
+                        <li>Ментор в PHP School</li>
+                        <li>Более 5 лет в разработке <br /> Senior PHP Developer</li>
+
+                        <li>Более 10 лет в системном <br /> администрировании</li>
+                    </ul>
+
+                </div>
+            </div>
+            <div class="block-7-item">
+                <img src="./images/mentor-3.jpg" />
+                <div>
+                    <p>Владислав Важинский</p>
+                    <ul>
+                        <li>Коуч в PHP School</li>
+                        <li>Более 5 лет в коучинге</li>
+                    </ul>
+
+                </div>
+            </div>
+        </div>
+        <button onclick="setPopUp()" class="white-button">Записаться на консультацию</button>
+    </section>
+
+    <section id="packages" class="container-2 block-8 ">
+        <p class="mini-text">Пришла пора выбирать</p>
+        <h3 class="title">Форматы участия <br /> в <span style="color:#3673FA">BACKEND BOOTCAMP</span> </h3>
+
+        <div>
+            <div class="plan-item standart-plan">
+                <div class="plan-head ">
+                    <h6>Standart</h6>
+                    <span>4 месяца</span>
+<!--                    <br>-->
+<!--                    <span>60 000 руб* / 385 000 тенге</span>-->
+                </div>
+                <ul>
+                    <li>
+                        <img src="./images/icons/check-st.svg" />
+                        4-месячная программа буткемпа (50+ занятий)</li>
+                        <li>
+                            <img src="./images/icons/check-st.svg" />
+                            Чек-листы
+                        </li>
+                        <li>
+                            <img src="./images/icons/check-st.svg" />
+                            Примеры кода
+                        </li>
+                        <li>
+                            <img src="./images/icons/check-st.svg" />
+                            Доступ к групповым онлайн-созвонам с ответами на вопросы и разборами с демонстрацией экрана
+                        </li>
+                        </ul>
+                        <div class="plan-price">
+                            <h6>от 3 200 руб/мес<br>
+                                <!--                    <h6>от 19 200 ₸/мес</h6>-->
+                                <p>*В рассрочку на удобное время (3-24 мес)
+                                    Доп. скидка при оплате картой
+                                </p>
+                        </div>
+                        <button onclick="setPopUp()">Забронировать место</button>
+                </div>
+                <div class="plan-item premium-plan">
+                    <div class="plan-head ">
+                        <h6>Premium</h6>
+                        <span>4 месяца</span>
+<!--                    <br>-->
+<!--                    <span>160 000 руб* / 1 млн тенге</span>-->
+                </div>
+                <ul>
+                    <li>
+                        <img src="./images/icons/check-pr.svg" />
+                        4-месячная программа буткемпа (50+ занятий)</li>
+                            <li>
+                                <img src="./images/icons/check-pr.svg" />
+                                Чек-листы
+                            </li>
+                            <li>
+                                <img src="./images/icons/check-pr.svg" />
+                                Примеры кода
+                            </li>
+                            <li>
+                                <img src="./images/icons/check-pr.svg" />
+                                Проверка Д/З
+                            </li>
+                            <li>
+                                <img src="./images/icons/check-pr.svg" />
+                                Telegram-группа для общения с участниками и поддержки от менторов
+                            </li>
+                            <li>
+                                <img src="./images/icons/check-pr.svg" />
+                                16 групповых онлайн-созвонов с ответами на вопросы и разборами с демонстрацией экрана
+                            </li>
+                            <li>
+                                <img src="./images/icons/check-pr.svg" />
+                                Практика на боевом проекте (впишете себе этот проект в резюме)
+                            </li>
+                            <li>
+                                <img src="./images/icons/check-pr.svg" />
+                                Помощь с поиском первого коммерческого проекта
+                            </li>
+
+                            </ul>
+                            <div class="plan-price">
+                                <h6>
+                                    от 9 170 руб/мес
+                                    <!--                                от 55 020 ₸/мес-->
+                                </h6>
+                                <p>*В рассрочку на удобное время (3-24 мес)
+                                    Доп. скидка при оплате картой
+                                </p>
+                            </div>
+                            <button onclick="setPopUp('pr')">Забронировать место</button>
+                    </div>
+                    <div class="plan-item business-plan">
+                        <div class="plan-head ">
+                            <h6>Business</h6>
+                            <span>6 месяцeв</span>
+                            <!--                    <br>-->
+                            <!--                    <span>250 000 руб* / 1.6 млн тенге</span>-->
+                        </div>
+                        <ul>
+                            <li>
+                                <img src="./images/icons/check-bs.svg" />
+                                4-месячная программа буткемпа (50+ занятий)</li>
+                    <li>
+                        <img src="./images/icons/check-bs.svg" />
+                        Чек-листы
+                    </li>
+                    <li>
+                        <img src="./images/icons/check-bs.svg" />
+                        Примеры кода
+                    </li>
+                    <li>
+                        <img src="./images/icons/check-bs.svg" />
+                        Проверка Д/З
+                    </li>
+                    <li>
+                        <img src="./images/icons/check-bs.svg" />
+                        Telegram-группа для общения с участниками и поддержки от менторов
+                    </li>
+                    <li>
+                        <img src="./images/icons/check-bs.svg" />
+                        16 групповых онлайн-созвонов с ответами на вопросы и разборами с демонстрацией экрана
+                    </li>
+                    <li>
+                        <img src="./images/icons/check-bs.svg" />
+                        Практика на боевом проекте (впишете себе этот проект в резюме)
+                    </li>
+                    <li>
+                        <img src="./images/icons/check-bs.svg" />
+                        Помощь с поиском первого коммерческого проекта
+                    </li>
+                    <li>
+                        <img src="./images/icons/check-bs.svg" />
+                        Персональный доступ к менторам и консультации по любым вопросам
+                    </li>
+
+                </ul>
+                <div class="plan-price">
+                    <h6>
+                        от 13 540 руб/мес
+                                <!--                        от 81 240 ₸/мес-->
+                                </h6>
+                                <p>*В рассрочку на удобное время (3-24 мес)
+                                    Доп. скидка при оплате картой
+                                </p>
+                    </div>
+                    <button onclick="setPopUp('bs')">Забронировать место</button>
+                </div>
+            </div>
+    </section>
+
+
+    <section id="reviews" class="container-2 block-9">
+        <div>
+
+            <div class="block-9-head">
+                <p class="mini-text">Что о нас говорят ученики?</p>
+                <h3 class="title">Лучше всего о нас расскажут наши выпускники, ознакомьтесь с отзывыми </h3>
+            </div>
+            <div class="block-9-texts">
+                <span>Базовые технические знания</span>
+                <span>Много практики</span>
+                <span>Быстрый рост</span>
+                <span>Много практики</span>
+            </div>
+        </div>
+
+
+        <div class="swiper mySwiper">
+            <div class="block-9-first">
+                <p class="swiper-pagination">1/11</p>
+                <div class="swiper-btns">
+                    <div id="swiperPrev" class="swiper-prev swiper-btn">
+                        <img src="./images/icons/arrow.svg" />
+                        <img src="./images/icons/back.svg" />
+                    </div>
+                    <div id="swiperNext" class="swiper-next swiper-btn">
+                        <img src="./images/icons/arrow-2.svg" />
+                        <img src="./images/icons/next.svg" />
+                    </div>
+                </div>
+            </div>
+            <div id="swiperItems" class="swiper-wrapper">
+
+            </div>
+        </div>
+
+    </section>
+
+    <section class="container-2 block-10 ">
+        <h3 class="title">Чтобы самостоятельно освоить профессию <span
+                style="color: #3375F6;">BACKEND</span>-разработчика,
+            требуется 3–4 года работы
+        </h3>
+        <div>
+            <div class="block-10-first">
+                <p>Благодаря<span style="color: #3375F6;"> BACKEND BOOTCAMP </span>вы сможете
+                    пройти этот же
+                    путь за 6
+                    месяцев.</p>
+            </div>
+            <div class="block-10-second">
+                <p><img src="./images/icons/vector.svg" />Записывайся на консультацию, чтобы
+                    успеть попасть
+                    в текущий
+                    набор</p>
+                <p><img src="./images/icons/vector.svg" />Количество участников ограничено,
+                    чтобы уделить
+                    максимум
+                    нашего внимания каждому ученику и довести до
+                    результата</p>
+            </div>
+            <button onclick="setPopUp()">Получить консультацию</button>
+        </div>
+    </section>
+
+    <section class="container-2 block-11 ">
+        <p class="mini-text">FAQ</p>
+        <h3 class="title">Отвечаем на часто задаваемые вопросы</h3>
+        <p class="com">Если останутся вопросы, ответ на которые найти не удалось — пишите нам в личные сообщения</p>
+        <button onclick="setPopUp()">Задать вопрос</button>
+        <div class="faq-menu">
+            <div>
+                <div class="faq-menu-head" onclick="setFaqItem(1)">
+                    <p>Я не уверен, что у меня получится, ведь никогда не работал с кодом. Нужно иметь профильные знания
+                        и
+                    </p>
+                    <button class="faq-btn-1">+</button>
+                </div>
+                <p class="faq-open-1 faq-text">Нет, в этом и суть нашей программы. При правильном подходе к обучению,
+                    самостоятельном расширении
+                    кругозора и своевременном выполнении домашних заданий вы сможете достигнуть результата даже без
+                    специальных базовых знаний. Во всём помогут опытные наставники, которые будут курировать вас на
+                    протяжении всего курса.</p>
+            </div>
+            <div>
+                <div class="faq-menu-head" onclick="setFaqItem(2)">
+                    <p>Когда стартует обучение?
+                    </p>
+                    <button class="faq-btn-2">+</button>
+                </div>
+                <p class="faq-open-2 faq-text">У нас нет понятия “потоков” и “запусков”, что позволяет начинать обучение
+                    еженедельно. Как только оплачиваете курс, мы выдаем все необходимые доступы и фиксируем Ваше участие
+                    в ближайшем созвоне с учениками - среда 20:00 (по Мск).</p>
+            </div>
+            <div>
+                <div class="faq-menu-head" onclick="setFaqItem(3)">
+                    <p>Какой график обучения? Получится ли совмещать его с работой?
+                    </p>
+                    <button class="faq-btn-3">+</button>
+                </div>
+                <p class="faq-open-3 faq-text">Вы можете работать с материалами курса в удобное время, двигаясь по
+                    программе в подходящем вам темпе. Обучение организовано таким образом, чтобы вы могли совмещать его
+                    с работой, учебой и личной жизнью.</p>
+            </div>
+            <div>
+                <div class="faq-menu-head" onclick="setFaqItem(4)">
+                    <p>Сколько часов в неделю мне нужно будет уделять учёбе?
+                    </p>
+                    <button class="faq-btn-4">+</button>
+                </div>
+                <p class="faq-open-4 faq-text">Всё зависит только от вас. В среднем наши студенты занимаются от трёх до
+                    пяти часов в неделю.</p>
+            </div>
+    </section>
+
+
+    <section id="popUp" class="pop-up">
+        <span onclick="setPopUp()"></span>
+        <div>
+            <button onclick="setPopUp()">
+                <img src="./images/icons/close.svg" alt="">
+            </button>
+            <div class="pop-up-1 pop-up-box">
+                <h4 id="popUpTitle">Standart <span>Тариф </span></h4>
+                <div class="price-textes">
+                    <p>
+                        Стоимость <span>90 000 руб</span>
+                    </p>
+                    <p>
+                        Скидка <span>-20 000 руб</span>
+                    </p>
+                    <p>
+                        Итого <span>70 000 руб</span>
+                    </p>
+                </div>
+                <div onclick="selectPopUpField(0)" class="pop-up-field pop-up-selected">
+                    <img src="./images/icons/black-hearth.svg" />
+                    <p>Оставить заявку на бесплатную консультацию</p>
+                </div>
+                <div onclick="selectPopUpField(1)" class="pop-up-field">
+                    <img src="./images/icons/percent.svg" />
+                    <p>Банковской картой</p>
+                </div>
+                <div onclick="selectPopUpField(2)" class="pop-up-field">
+                    <img src="./images/icons/tbank.svg" class="tarif-bank-img" />
+                    <p>Оформить рассрочку от Т-Банк</p>
+                </div>
+                <!--                <div onclick="selectPopUpField(2)" class="pop-up-field">-->
+                <!--                    <img src="./images/icons/kaspi.png" class="tarif-bank-img" />-->
+                <!--                    <p>Оформить рассрочку от Kaspi</p>-->
+                <!--                </div>-->
+                <!--                <div onclick="selectPopUpField(4)" class="pop-up-field">-->
+                <!--                    <img src="./images/icons/glob-2.svg" />-->
+                <!--                    <p>Оформить рассрочку через другие банки</p>-->
+                <!--                </div>-->
+            </div>
+            <div class="pop-up-2 pop-up-box">
+
+                <div class="calculator hidden" style="display: none">
+                    <h4>Калькулятор рассрочки</h4>
+                    <p>Время рассрочки</p>
+                    <div class="range-box">
+                        <p id="rangeValueText">12 месяцев</p>
+                        <input type="range" id="rangeInp" step="1" value="5" min="0" max="11" />
+                        <div>
+                            <span>3</span>
+                            <span>4</span>
+                            <span>6</span>
+                            <span>9</span>
+                            <span>10</span>
+                            <span>12</span>
+                            <span>15</span>
+                            <span>18</span>
+                            <span>24</span>
+                            <span>28</span>
+                            <span>30</span>
+                            <span>36</span>
+                        </div>
+
+                    </div>
+                    <p class="payment-title">Ежемесячный платеж</p>
+                    <div class="counter">
+                        <button id="priceDownButton" onclick="setPrice(1)">-</button>
+                        <p id="priceText">4848 руб</p>
+                        <button id="priceUpButton" onclick="setPrice(-1)">+</button>
+                    </div>
+                </div>
+                <form class="pop-up-form" method="post" action="form.php">
+                    <h4>Контактные данные</h4>
+                    <label>Фамилия, Имя, Отчество*</label>
+                    <input required placeholder="Болонин Андрей Владимирович" type="text" name="fio" />
+                    <label>Номер телефона*</label>
+                    <input required type="tel" placeholder="+7 778 369 50 46" name="phone" />
+                    <label>Ник в Telegram</label>
+                    <input required type="text" placeholder="@andreybolonin" name="telegram" />
+                    <label>Электронная почта*</label>
+                    <input required type="email" placeholder="example@gmail.com" name="email" />
+                    <!--                    <div>-->
+                    <!--                        <input required id="checkbox" type="checkbox" />-->
+                    <!--                        <p>Я даю согласие на рекламную рассылку</p>-->
+                    <!--                    </div>-->
+                    <button type="submit">Отправить</button>
+                    <p>Нажимая на кнопку, Вы соглашаетесь на обработку персональных данных и с публичной
+                        офертой </p>
+                </form>
+            </div>
+    </section>
+
+    <section class="pop-up-video" id="modalVideo">
+        <!--        <img src="./images/icons/close.svg" onclick="setModalVideo()" alt="">-->
+        <!--        </button>-->
+        <span onclick="setModalVideo()"></span>
+        <div>
+            <iframe id="videoBox" width="100%" height="100%" style="width: 100%; height: 100%;" src="">
+            </iframe>
+        </div>
+    </section>
+
+    <footer class="container-2">
+        <a href="#">
+            <h2 class="f-logo"><span style="color:#3673FA">PHP</span> School</h2>
+        </a>
+        <div>
+            <div class="f-item">
+                <p>Навигация</p>
+                <ul class="f-list">
+                    <li>
+                        <a class="f-text" href="#">
+                            Главная
+                        </a>
+                    </li>
+                    <li>
+                        <a class="f-text" href="#">
+                            Формат
+                        </a>
+                    </li>
+                    <li>
+                        <a class="f-text" href="#">
+                            Результат
+                        </a>
+                    </li>
+                    <li>
+                        <a class="f-text" href="#">
+                            О нас
+                        </a>
+                    </li>
+                    <li>
+                        <a class="f-text" href="#">
+                            Пакеты
+                        </a>
+                    </li>
+                    <li>
+                        <a class="f-text" href="#">
+                            Отзывы
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            <div class="f-item">
+                <p>Внешние ссылки</p>
+                <ul class="f-list">
+                    <!--                    <li>-->
+                    <!--                        <a class="f-text" href="#">-->
+                    <!--                            Бесплатный курс-->
+                    <!--                        </a>-->
+                    <!--                    </li>-->
+                    <!--                    <li>-->
+                    <!--                        <a class="f-text" href="#">-->
+                    <!--                            Недельный ИНТЕНСИВ-->
+                    <!--                        </a>-->
+                    <!--                    </li>-->
+
+                </ul>
+            </div>
+            <div class="f-item">
+                <p>Информация</p>
+                <ul class="f-list f-list-2">
+                    <li>
+                        ИП Болонин Андрей Владимирович
+                    </li>
+                    <li>
+                        ИНН: 900100209106
+                    </li>
+                    <li>
+                        ОГРНИП: 323900100006340
+                    </li>
+                    <li>
+                        Р/С: 40802810200004161405
+                    </li>
+                    <li>
+                        г. Тула, ул. Самоварная, 21, оф. 203
+                    </li>
+                    <li>
+                        Телефон: +7 952 493 39 71
+                    </li>
+                    <li>
+                        <a class="f-text" href="/terms/">Оферта</a>
+                    </li>
+                    <li>
+                        <a class="f-text" href="/privacy/">Политика конфиденциальности</a>
+                    </li>
+                    <li>
+                        <a class="f-text" href="/waiver/">Предупреждение о правах</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="f-item">
+                <p>Контакты</p>
+                <ul class="f-list">
+                    <li>
+                        Свяжись любым удобным способом
+                    </li>
+                    <li class="f-links">
+                        <a href="https://t.me/andreybolonin">
+                            <img src="./images/icons/tg.svg" />
+                        </a>
+                        <a href="https://www.tiktok.com/@andreybolonin1989">
+                            <img src="./images/icons/tt.svg" />
+                        </a>
+                        <a href="mailto:andreybolonin1989@gmail.com">
+                            <img src="./images/icons/mail.svg" />
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js"></script>
+
+    <script src="./scripts/script.js"></script>
+    <script src="./scripts/modalvideo.js"></script>
+    <script>
+        function initPhysicsCloud(containerId) {
+            const container = document.getElementById(containerId);
+            if (!container) return;
+
+            const Engine = Matter.Engine,
+                Render = Matter.Render,
+                Runner = Matter.Runner,
+                Bodies = Matter.Bodies,
+                Composite = Matter.Composite,
+                Mouse = Matter.Mouse,
+                MouseConstraint = Matter.MouseConstraint,
+                Events = Matter.Events;
+
+            // 1. Создаем движок
+            const engine = Engine.create();
+            engine.world.gravity.y = 0;
+
+            // 2. Получаем размеры контейнера
+            let width = container.clientWidth;
+            let height = container.clientHeight;
+
+            // 3. Создаем стены
+            const wallThickness = 500;
+            const wallOptions = {
+                isStatic: true,
+                render: { visible: false },
+                restitution: 0.8
+            };
+
+            let walls = [];
+
+            const addWalls = () => {
+                Composite.remove(engine.world, walls);
+                walls = [
+                    Bodies.rectangle(width / 2, -wallThickness / 2, width + 200, wallThickness, wallOptions),
+                    Bodies.rectangle(width / 2, height + wallThickness / 2, width + 200, wallThickness, wallOptions),
+                    Bodies.rectangle(width + wallThickness / 2, height / 2, wallThickness, height + 200, wallOptions),
+                    Bodies.rectangle(-wallThickness / 2, height / 2, wallThickness, height + 200, wallOptions)
+                ];
+                Composite.add(engine.world, walls);
+            };
+
+            addWalls();
+
+            // 4. Элементы в тела
+            const tags = container.querySelectorAll('.physics-tag');
+            const bodies = [];
+
+            tags.forEach((tag) => {
+                tag.classList.add('active');
+
+                const x = Math.random() * (width - 100) + 50;
+                const y = Math.random() * (height - 100) + 50;
+
+                const body = Bodies.rectangle(x, y, tag.offsetWidth, tag.offsetHeight, {
+                    restitution: 0.9,
+                    frictionAir: 0.02,
+                    chamfer: { radius: tag.offsetHeight / 2 }
+                });
+
+                Matter.Body.setVelocity(body, {
+                    x: (Math.random() - 0.5) * 5,
+                    y: (Math.random() - 0.5) * 5
+                });
+
+                body.plugin = { htmlElement: tag };
+                bodies.push(body);
+            });
+
+            Composite.add(engine.world, bodies);
+
+            // =================================================
+            // === НОВАЯ ФУНКЦИЯ: Обновление размеров тел при ресайзе ===
+            const updateBodiesSizes = () => {
+                bodies.forEach((body) => {
+                    const tag = body.plugin.htmlElement;
+                    const newWidth = tag.offsetWidth;
+                    const newHeight = tag.offsetHeight;
+
+                    // Создаем новые вершины для прямоугольника с учетом нового размера DOM-элемента
+                    const newVertices = Matter.Bodies.rectangle(body.position.x, body.position.y, newWidth,
+                        newHeight, {
+                        chamfer: { radius: newHeight / 2 }
+                    }).vertices;
+
+                    // Устанавливаем новые вершины, что фактически меняет размер тела
+                    Matter.Body.setVertices(body, newVertices);
+
+                    // Пересчитываем центры масс, инерцию, площадь и т.д.
+                    Matter.Body.setMass(body, Matter.Body.getMass(body) / body.area *
+                        Matter.Body.getArea(body.vertices));
+                    Matter.Body.setInertia(body, Matter.Body.calculateInertia(body.vertices, body.mass));
+                });
+            };
+            // =================================================
+
+            // 5. Управление мышью (оставляем без изменений)
+            const mouse = Mouse.create(container);
+            const mouseConstraint = MouseConstraint.create(engine, {
+                mouse: mouse,
+                constraint: {
+                    stiffness: 0.07,
+                    render: { visible: false }
+                }
+            });
+
+            mouse.element.removeEventListener("mousewheel", mouse.mousewheel);
+            mouse.element.removeEventListener("DOMMouseScroll", mouse.mousewheel);
+
+            container.addEventListener('mouseleave', () => {
+                mouseConstraint.constraint.bodyB = null;
+                mouseConstraint.body = null;
+                mouseConstraint.mouse.button = -1;
+            });
+
+            Composite.add(engine.world, mouseConstraint);
+
+            // 5.5. Ограничитель границ (Clamp) (оставляем без изменений)
+            Events.on(engine, 'beforeUpdate', function () {
+                bodies.forEach(body => {
+                    const halfWidth = (body.bounds.max.x - body.bounds.min.x) / 2;
+                    const halfHeight = (body.bounds.max.y - body.bounds.min.y) / 2;
+
+                    let x = body.position.x;
+                    let y = body.position.y;
+                    let velocityX = body.velocity.x;
+                    let velocityY = body.velocity.y;
+
+                    if (x < halfWidth) { x = halfWidth; velocityX = Math.abs(velocityX) * 0.5; } else if (x > width -
+                        halfWidth) {
+                        x = width - halfWidth;
+                        velocityX = -Math.abs(velocityX) * 0.5;
+                    }
+
+                    if (y < halfHeight) { y = halfHeight; velocityY = Math.abs(velocityY) * 0.5; } else if (y >
+                        height - halfHeight) {
+                        y = height - halfHeight;
+                        velocityY = -Math.abs(velocityY) * 0.5;
+                    }
+
+                    if (x !== body.position.x || y !== body.position.y) {
+                        Matter.Body.setPosition(body, { x, y });
+                        Matter.Body.setVelocity(body, { x: velocityX, y: velocityY });
+                    }
+                });
+            });
+
+            // 6. Запуск (оставляем без изменений)
+            const runner = Runner.create();
+            Runner.run(runner, engine);
+
+            // 7. Рендер (синхронизация HTML и физики) (оставляем без изменений)
+            (function render() {
+                window.requestAnimationFrame(render);
+                bodies.forEach(body => {
+                    const el = body.plugin.htmlElement;
+                    if (el) {
+                        const { x, y } = body.position;
+                        const angle = body.angle;
+                        // ВАЖНО: el.offsetWidth / 2 и el.offsetHeight / 2 - всегда актуальны
+                        el.style.transform = `translate(${x - el.offsetWidth / 2}px, ${y - el.offsetHeight /
+                            2}px) rotate(${angle}rad)`;
+                    }
+                });
+            })();
+
+            // 8. Ресайз
+            const resizeObserver = new ResizeObserver(entries => {
+                for (let entry of entries) {
+                    width = entry.contentRect.width;
+                    height = entry.contentRect.height;
+                    addWalls();
+                    // === ВЫЗОВ НОВОЙ ФУНКЦИИ ПРИ ИЗМЕНЕНИИ РАЗМЕРА ===
+                    updateBodiesSizes();
+                    // ===============================================
+                }
+            });
+            resizeObserver.observe(container);
+
+            // Хаотичное движение (оставляем без изменений)
+            const applyChaos = () => {
+                bodies.forEach(body => {
+                    if (mouseConstraint.body === body) return;
+                    const forceMagnitude = 0.015;
+                    Matter.Body.applyForce(body, body.position, {
+                        x: (Math.random() - 0.5) * forceMagnitude,
+                        y: (Math.random() - 0.5) * forceMagnitude
+                    });
+                });
+            };
+
+            const chaosInterval = setInterval(applyChaos, 500);
+        }
+
+        // Запуск
+        initPhysicsCloud('my-cloud-container');
+    </script>
+</body>
+
+</html>

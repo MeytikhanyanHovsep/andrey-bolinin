@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles/style.css">
+    <link rel="stylesheet" href="./styles/marathon.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Бесплатный 7-дневный марафон PHP School</title>
+</head>
+
+<body>
+    <main id="main" class=" container">
+        <div class="main_first">
+            <div>
+                <a href="./index.html">
+
+                    <h1>
+
+                        <span style="color:#3673FA">PHP</span> School
+                    </h1>
+                </a>
+                <div class="main-head-socials">
+                    <a href="https://t.me/phpschool_community">
+                        <img src="./images/icons/tg-3.svg" />
+                    </a>
+                    <a href="https://www.tiktok.com/@andreybolonin1989">
+                        <img src="./images/icons/tt-3.svg" />
+                    </a>
+                    <a href="#">
+                        <img src="./images/icons/mail-3.svg" />
+                    </a>
+                </div>
+            </div>
+            <p class="mini-text">Бесплатный 7-дневный марафон</p>
+
+            <p>
+                Для тех, кто хочет быть разработчиком,<br /> но не знает, с чего начать
+            </p>
+            <img src="./images/icons/star.svg" />
+            <h3 class="main_title">
+                Как стать разработчиком <br /> уже через 4-6 месяцев
+                <br />
+            </h3>
+            <span style="text-transform: uppercase; font-weight: bold;">Backend BootCamp</span>
+
+            <p style="max-width: 340px;" class="main-last-text">
+                На марафоне вы сделаете своё первое веб-приложение и поймёте, насколько подходит
+                вам профессия
+            </p>
+            <div class="main-socials">
+                <a href="https://t.me/phpschool_community">
+                    <img src="./images/icons/tg.svg" />
+                </a>
+                <a href="https://www.tiktok.com/@andreybolonin1989">
+                    <img src="./images/icons/tt.svg" />
+                </a>
+                <a href="#">
+                    <img src="./images/icons/mail.svg" />
+                </a>
+            </div>
+        </div>
+        <form class="main-second" id="form" method="post" action="https://lms.andreybolonin.com/registration">
+            <h4>Забронируй своё место на марафоне</h4>
+            <label>Имя*</label>
+            <input required placeholder="Андрей" type="text" name="name" />
+            <label>Номер телефона*</label>
+            <input required type="tel" placeholder="+7 778 369 50 36" name="phone" />
+
+            <label>Электронная почта*</label>
+            <input required type="email" placeholder="info@gmail.com" name="email" />
+            <label>Пароль*</label>
+            <input required type="password" placeholder="**********" name="password" />
+            <button type="submit">Участвовать бесплатно</button>
+            <p>Нажимая на кнопку, Вы соглашаетесь на обработку персональных данных и с публичной
+                офертой </p>
+            <div class="sign-links">
+
+                <a href="https://lms.andreybolonin.com/yandex/login"><i class="fab fa-solid fa-yandex"></i> Участвовать с Яндекс</a>
+<!--                <a href="https://lms.andreybolonin.com/google/login"><i class="fa-brands fa-google"></i> Войти с Google</a>-->
+            </div>
+            <div class="sign-links">
+                <div>
+                    <script nonce="csp_nonce" src="https://unpkg.com/@vkid/sdk@<3.0.0/dist-sdk/umd/index.js"></script>
+                    <script nonce="csp_nonce" type="text/javascript">
+                        if ('VKIDSDK' in window) {
+                            const VKID = window.VKIDSDK;
+
+                            VKID.Config.init({
+                                app: 54393595,
+                                redirectUrl: 'https://lms.andreybolonin.com/vk/verification',
+                                responseMode: VKID.ConfigResponseMode.Callback,
+                                source: VKID.ConfigSource.LOWCODE,
+                                scope: 'email phone', // Заполните нужными доступами по необходимости
+                            });
+
+                            const oneTap = new VKID.OneTap();
+
+                            oneTap.render({
+                                container: document.currentScript.parentElement,
+                                fastAuthEnabled: false,
+                                showAlternativeLogin: true,
+                                contentId: 8,
+                                styles: {
+                                    height: 52
+                                }
+                            })
+                                .on(VKID.WidgetEvents.ERROR, vkidOnError)
+                                .on(VKID.OneTapInternalEvents.LOGIN_SUCCESS, function (payload) {
+                                    const code = payload.code;
+                                    const deviceId = payload.device_id;
+
+                                    /*fetch('https://lms.andreybolonin.com/vk/verification', {
+                                        method: 'POST',
+                                        headers: {'Content-Type': 'application/json'},
+                                        body: JSON.stringify({
+                                            code: payload.code,
+                                            device_id: payload.device_id,
+                                            // user_id: payload.user_id // Дополнительные данные
+                                        })
+                                    });*/
+                                    // window.location.replace(`https://lms.andreybolonin.com/vk/verification/?code=${payload.code}&device_id=${payload.device_id}`)
+
+                                    VKID.Auth.exchangeCode(code, deviceId)
+                                        .then(vkidOnSuccess)
+                                        .catch(vkidOnError);
+                                });
+
+                            function vkidOnSuccess(data) {
+                                if (data && data.access_token) {
+                                    const accessToken = data.access_token;
+                                    const idToken = data.id_token;
+
+                                    // Здесь вы можете использовать access_token для обращения к VK API или
+                                    // использовать idToken для расшифровки информации о пользователе
+
+                                    window.location.replace(`https://lms.andreybolonin.com/vk/verification/?access_token=${accessToken}&id_token=${idToken}`)
+                                    // // Пример: Отправка Access Token на сервер для дальнейшей обработки
+                                    // fetch(`<?= $site ?>/login/vk_callback.php`, {
+                                    //     method: 'POST',
+                                    //     headers: {
+                                    //         'Content-Type': 'application/json'
+                                    //     },
+                                    //     body: JSON.stringify({ access_token: accessToken })
+                                    // })
+                                    //     .then(response => response.json())
+                                    //     .then(result => {
+                                    //         console.log('Server response:', result);
+                                    //     })
+                                    //     .catch(e => console.log('Ошибка при обработке ответа сервера:', e));
+
+
+                                    console.log('Получен access_token:', accessToken);
+                                } else {
+                                    console.error('Неожиданные данные', data);
+                                }
+                            }
+
+                            function vkidOnError(error) {
+                                // Обработка ошибки
+                            }
+                        }
+                    </script>
+                </div>
+            </div>
+        </form>
+    </main>
+
+    <section class="container-2 block-1 ">
+        <div>
+            <h3 class="title">Вы можете стать топ-<br />разработчиком<br /> с зп  <span
+                    style="color: #3375F6;">$2500 уже через 2 месяца</span>
+            </h3>
+            <p class="mini-text">Топ-разработчик</p>
+        </div>
+        <div>
+            <div class="block-1-first block-1-items">
+                <div class="block-1-titles">
+
+                    <p>Вы сейчас</p>
+                    <img src="./images/icons/emoji-2.png" alt="emoji">
+                </div>
+                <ul>
+                    <li>
+                        <img src="./images/icons/vector-2.svg" />
+                        <p>Хотите зарабатывать больше</p>
+                    </li>
+
+                    <li>
+                        <img src="./images/icons/vector-2.svg" />
+                        <p>Понимаете, ч т о IT — самое перспективное направление</p>
+                    </li>
+
+                    <li>
+                        <img src="./images/icons/vector-2.svg" />
+                        <p>Не знаете, получится ли у вас и стоит ли тратить на это время</p>
+                    </li>
+
+                    <li>
+                        <img src="./images/icons/vector-2.svg" />
+                        <p>В полной неопределенности: с чего начать и куда идти</p>
+                    </li>
+                </ul>
+            </div>
+            <div class="block-1-second block-1-items">
+                <div class="block-1-titles">
+
+                    <p>Вы после марафона</p>
+                    <img src="./images/icons/emoji-3.png" alt="emoji">
+                </div>
+                <ul>
+                    <li>
+                        <img src="./images/icons/check-3.svg" />
+                        <p>Понимаете , что разработка — это не сложно</p>
+                    </li>
+
+                    <li>
+                        <img src="./images/icons/check-3.svg" />
+                        <p>Умеете писать базовый код</p>
+                    </li>
+
+                    <li>
+                        <img src="./images/icons/check-3.svg" />
+                        <p>Понимаете, нравится ли вам эта профессия и хотите ли продолжать в ней расти</p>
+                    </li>
+
+                    <li>
+                        <img src="./images/icons/check-3.svg" />
+                        <p>Уверены в своих силах. Проверили на марафоне — все получается</p>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="container-2 block-2 ">
+        <div>
+            <h3 class="title">Нужно просто понять, <span style="color: #3375F6;">как правильно расти</span> в этой
+                профессии
+            </h3>
+            <p class="mini-text">Как правильно расти?</p>
+        </div>
+        <div>
+            <div class="dark-arrow">
+                <span>1-2 года</span>
+                <img src="./images/icons/dark-arrow.svg" alt="arrow" />
+            </div>
+            <div class="dark-arrow-2">
+                <img src="./images/icons/dark-arrow.svg" alt="arrow" />
+                <span>2-3 года</span>
+            </div>
+            <div class="block-2-item block-2-item-1">
+                <p>
+                    Junior
+                </p>
+                <img src="./images/assets/junior.png" />
+                <div>$300-1500</div>
+            </div>
+            <div class="block-2-item">
+                <p>
+                    Middle
+                </p>
+                <img src="./images/assets/middle.png" />
+                <div>$1500-2000</div>
+            </div>
+            <div class="block-2-item">
+                <p>
+                    Senior
+                </p>
+                <img src="./images/assets/senior.png" />
+                <div>$2000-4000</div>
+            </div>
+
+        </div>
+        <div>
+            <div>
+
+                <img src="./images/interview-1.png" style="cursor: pointer;" onclick="setModalVideo(`AOeaCqsL5Rc`)"
+                    alt="interview-moment" />
+            </div>
+            <div class="block-2-last">
+                <img class="large-arrow" src="./images/icons/large-arrow.svg" alt="arrow" />
+
+
+                <span style="color:#3673FA"> У Игоря ЗП $2000+ в месяц</span> через 1,5 года после старта в профессии
+            </div>
+        </div>
+    </section>
+
+    <section id=" results" class="container-2 block-3">
+        <div>
+            <h3 class="title">Этот марафон для Вас если: </h3>
+            <p class="mini-text">Подходит для Вас?</p>
+        </div>
+        <div class="block-3-items">
+            <div>
+                <p>Упёрлись в то, что в нынешней профессии некуда расти. По деньгам, в первую очередь.</p>
+                <img src="./images/icons/statistic.svg" />
+            </div>
+            <div>
+                <p>В вашей IT-специальности высокая конкуренция, поэтому трудно найти работу
+                    даже на небольшую ЗП.
+                </p>
+                <img src="./images/icons/group-2.svg" />
+            </div>
+            <div>
+                <p>Чуть-чуть учили своими силами
+                    какой‑то из языков программирования, но самому не зашло и забросили разработку</p>
+                <img src="./images/icons/new-chat.svg" />
+            </div>
+            <div>
+                <p>Много лет назад вы ушли из IT в более хлебную тему. Хотите вернуться, но не получается:
+                    растеряли
+                    навыки, многое изменилось</p>
+                <img src="./images/icons/waterdrop-2.svg" />
+            </div>
+            <div>
+                <p>Ваш доход сейчас плавает. Заказы то есть, то нет. Хотите найти работу, которая будет
+                    приносить
+                    стабильно высокий доход</p>
+                <img src="./images/icons/wallet.svg" />
+            </div>
+            <div>
+                <p>Живёте сейчас удалённо от города, поэтому сейчас важно, чтобы работа была онлайн</p>
+                <img src="./images/icons/earth.svg" />
+            </div>
+            <div class="block-3-button">
+                <div>
+
+                    <a href="#form">Хочу пройти марафон</a>
+                </div>
+            </div>
+            <div>
+                <p>Вы уже много лет в профессии.
+                    Дошли до того этапа, когда скучно, а окружение в какой‑то мере стало противным. Смотрите
+                    по сторонам
+                    и думаете, с чего начать</p>
+                <img src="./images/icons/hearth.svg" />
+            </div>
+        </div>
+
+    </section>
+
+    <section class="container-2 block-4 ">
+        <div>
+            <h3 class="title">Что сделаете на марафоне?
+            </h3>
+            <p class="mini-text">Начнем?</p>
+        </div>
+        <div>
+            <div class="block-4-item">
+                <div>1 Шаг</div>
+                <div>
+
+                    <img src="./images/assets/man-thinking.png" alt="man-thinking">
+                </div>
+                <p>Настроите окружение
+                    разработчика, чтобы
+                    начать писать код</p>
+            </div>
+            <div class="block-4-item">
+                <div>2 Шаг</div>
+                <div>
+
+                    <img src="./images/assets/man-programming.png" alt="man-programming">
+                </div>
+                <p>PHP и поработаете в профессиональном редакторе кода (IDE)</p>
+            </div>
+            <div class="block-4-item">
+                <div>3 Шаг</div>
+                <div>
+
+                    <img src="./images/assets/laptop.png" alt="laptop">
+                </div>
+                <p>Научитесь запускать веб-сервер, видеть ошибки и устранять их</p>
+            </div>
+            <div class="block-4-item">
+                <div>4 Шаг</div>
+                <div>
+
+                    <img src="./images/assets/man-studying.png" alt="man-studying">
+                </div>
+                <p>Напишите свое первое веб- приложение</p>
+            </div>
+        </div>
+        <img src="./images/icons/arrow-bottom.svg" alt="arrow" />
+        <div class="block-4-button">
+                    <a href="#form">Подключиться к марафону</a>
+                </div>
+
+    </section>
+
+    <section class="container-2 block-5 ">
+        <div>
+            <h3 class="title">Что говорят о своих результатах ученики <span
+                    style="color: #3375F6; white-space: nowrap;">PHP
+                    School</span>
+            </h3>
+            <p class="mini-text">Результаты</p>
+        </div>
+
+        <div style="position: relative;">
+            <div>
+                <img src="./images/interview.png" style="cursor: pointer;" onclick="setModalVideo('zefA8SbIE78')"
+                    alt="interview-moment" />
+            </div>
+
+
+            <div class="block-5-last">
+                <p>Посмотри видео. Это всего 2 минуты
+                    <span class="int-arrow">
+                        <img src="./images/icons/int-arrow.svg" alt="arrow" />
+
+                    </span>
+                </p>
+                <p> Но сразу понятно, как быстро и чего можно достичь в разработке</p>
+                <img src="./images/icons/blue-arrow.svg" alt="arrow" />
+
+            </div>
+        </div>
+    </section>
+    <section class=" container block-6">
+        <div class="block-6_first">
+            <div>
+                <a href="./index.html">
+
+                    <h1>
+                        <span style="color:#3673FA">PHP</span> School
+                    </h1>
+                </a>
+                <p class="mini-text">Бесплатный 7-дневный марафон</p>
+            </div>
+            <div>
+
+                <h3 class="block-6_title">
+                    Как стать разработчиком <br /> уже через 4-6 месяцев
+                    <span style="text-transform: uppercase;">Backend BootCamp</span>
+                </h3>
+
+
+                <div class="f-socials">
+                    <a href="https://t.me/phpschool_community">
+                        <img src="./images/icons/tg.svg" />
+                    </a>
+                    <a href="https://www.tiktok.com/@andreybolonin1989">
+                        <img src="./images/icons/tt.svg" />
+                    </a>
+                    <a href="#">
+                        <img src="./images/icons/mail.svg" />
+                    </a>
+                </div>
+            </div>
+
+        </div>
+        <div>
+
+            <form class="block-6-second" method="post" action="https://lms.andreybolonin.com/registration">
+                <h4>Забронируй своё место на марафоне</h4>
+                <label>Имя*</label>
+                <input required placeholder="Андрей" type="text" name="name" />
+                <label>Номер телефона*</label>
+                <input required type="tel" placeholder="+7 778 369 50 36" name="phone" />
+
+                <label>Электронная почта*</label>
+                <input required type="email" placeholder="info@gmail.com" name="email" />
+                <label>Пароль*</label>
+                <input required type="password" placeholder="**********" name="password" />
+                <button type="submit">Участвовать бесплатно</button>
+                <p>Нажимая на кнопку, Вы соглашаетесь на обработку персональных данных и с публичной
+                    офертой </p>
+                <div class="sign-links">
+
+                    <a href="https://lms.andreybolonin.com/yandex/login"><i class="fab fa-solid fa-yandex"></i> Участвовать с Яндекс</a>
+<!--                    <a href="https://lms.andreybolonin.com/google/login"><i class="fa-brands fa-google"></i> Войти с Google</a>-->
+                </div>
+                <div class="sign-links">
+                    <div>
+<!--                        <script nonce="csp_nonce" src="https://unpkg.com/@vkid/sdk@<3.0.0/dist-sdk/umd/index.js"></script>-->
+                        <script nonce="csp_nonce" type="text/javascript">
+                            if ('VKIDSDK' in window) {
+                                const VKID = window.VKIDSDK;
+
+                                VKID.Config.init({
+                                    app: 54393595,
+                                    redirectUrl: 'https://lms.andreybolonin.com/vk/verification',
+                                    responseMode: VKID.ConfigResponseMode.Callback,
+                                    source: VKID.ConfigSource.LOWCODE,
+                                    scope: 'email phone', // Заполните нужными доступами по необходимости
+                                });
+
+                                const oneTap = new VKID.OneTap();
+
+                                oneTap.render({
+                                    container: document.currentScript.parentElement,
+                                    fastAuthEnabled: false,
+                                    showAlternativeLogin: true,
+                                    contentId: 8,
+                                    styles: {
+                                        height: 52
+                                    }
+                                })
+                                    .on(VKID.WidgetEvents.ERROR, vkidOnError)
+                                    .on(VKID.OneTapInternalEvents.LOGIN_SUCCESS, function (payload) {
+                                        const code = payload.code;
+                                        const deviceId = payload.device_id;
+
+                                        /*fetch('https://lms.andreybolonin.com/vk/verification', {
+                                            method: 'POST',
+                                            headers: {'Content-Type': 'application/json'},
+                                            body: JSON.stringify({
+                                                code: payload.code,
+                                                device_id: payload.device_id,
+                                                // user_id: payload.user_id // Дополнительные данные
+                                            })
+                                        });*/
+                                        // window.location.replace(`https://lms.andreybolonin.com/vk/verification/?code=${payload.code}&device_id=${payload.device_id}`)
+
+                                        VKID.Auth.exchangeCode(code, deviceId)
+                                            .then(vkidOnSuccess)
+                                            .catch(vkidOnError);
+                                    });
+
+                                function vkidOnSuccess(data) {
+                                    if (data && data.access_token) {
+                                        const accessToken = data.access_token;
+                                        const idToken = data.id_token;
+
+                                        // Здесь вы можете использовать access_token для обращения к VK API или
+                                        // использовать idToken для расшифровки информации о пользователе
+
+                                        window.location.replace(`https://lms.andreybolonin.com/vk/verification/?access_token=${accessToken}&id_token=${idToken}`)
+                                        // // Пример: Отправка Access Token на сервер для дальнейшей обработки
+                                        // fetch(`<?= $site ?>/login/vk_callback.php`, {
+                                        //     method: 'POST',
+                                        //     headers: {
+                                        //         'Content-Type': 'application/json'
+                                        //     },
+                                        //     body: JSON.stringify({ access_token: accessToken })
+                                        // })
+                                        //     .then(response => response.json())
+                                        //     .then(result => {
+                                        //         console.log('Server response:', result);
+                                        //     })
+                                        //     .catch(e => console.log('Ошибка при обработке ответа сервера:', e));
+
+
+                                        console.log('Получен access_token:', accessToken);
+                                    } else {
+                                        console.error('Неожиданные данные', data);
+                                    }
+                                }
+
+                                function vkidOnError(error) {
+                                    // Обработка ошибки
+                                }
+                            }
+                        </script>
+                    </div>
+                </div>
+            </form>
+            <img src="./images/icons/plus.svg" alt="plus" />
+            <div class="gift-box">
+                <img src="./images/assets/gift.png" alt="gift" />
+                <p>Отправим Вам словарь терминов профессиональной веб-разработки</p>
+            </div>
+        </div>
+
+    </section>
+    <section class="pop-up-video" id="modalVideo">
+<!--        <img src="./images/icons/close.svg" onclick="setModalVideo()" alt="">-->
+<!--        </button>-->
+        <span onclick="setModalVideo()"></span>
+        <div>
+            <iframe id="videoBox" width="100%" height="100%" style="width: 100%; height: 100%;" src="">
+            </iframe>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js"></script>
+    <script src="scripts/modalvideo.js"></script>
+</body>
+
+</html>

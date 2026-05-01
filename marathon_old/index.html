@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ru-RU">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>КАК СТАТЬ РАЗРАБОТЧИКОМ УЖЕ ЧЕРЕЗ 3 МЕСЯЦА</title>
+    <!-- SEO-->
+    <meta property="og:title" content="КАК СТАТЬ РАЗРАБОТЧИКОМ И ЗАРАБАТЫВАТЬ $2 500 С НУЛЯ">
+    <meta property="og:description" content="Бесплатный 4-дневный марафон для тех, кто хочет быть разработчиком, но не знает, как войти в тему ">
+    <meta property="og:image" content="">
+    <meta property="og:url" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <link rel="stylesheet" href="css/libs.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/media.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+  </head>
+  <body>
+    <div class="wrapper">
+      <header class="header">
+        <div class="container"><a class="header__logo" href="/"><img class="lazy" data-src="img/logo.png"></a></div>
+      </header>
+      <section class="section-first section">
+        <div class="container">
+          <div class="content">
+            <p class="uptitle"><b>Бесплатный 4-дневный марафон</b> для тех, кто хочет быть разработчиком, <br>но не знает, с чего начать</p>
+            <h1 class="title">КАК СТАТЬ РАЗРАБОТЧИКОМ УЖЕ <span>ЧЕРЕЗ 3 МЕСЯЦА</span></h1>
+            <p class="date">СТАРТ <?php $date = new DateTime();  echo $date->format('d'); ?> <?php setlocale(LC_ALL, 'ru_RU.UTF-8'); echo strftime('%B', $date->getTimestamp()); ?> | ОНЛАЙН</p>
+            <p class="text">На марафоне вы сделаете свое первое веб-приложение и поймете, насколько подходит вам эта профессия.</p>
+          </div>
+          <form class="form" id="form" accept-charset="utf-8" onsubmit="" action="phpschool.php<?php echo isset($_GET['utm_source']) ? '?utm_source='.$_GET['utm_source'] : '' ?>" method="post"><img class="lazy form__decor-1" data-src="img/form__decor-1.svg"><img class="lazy form__decor-2" data-src="img/form__decor-2.svg">
+            <p class="form__title">Забронируйте своё<br> место на марафоне</p>
+            <label class="input-wrap"><span>Ваше имя</span>
+              <input class="name" name="name" type="text" placeholder="Иван" required="">
+            </label>
+            <label class="input-wrap"><span>Ваш email</span>
+              <input class="email" name="email" type="email" placeholder="example@mail.com" required="">
+            </label>
+            <label class="input-wrap"><span>Ваш телефон</span>
+              <input class="phone" id="phone" name="phone" type="text" required="">
+            </label>
+            <div class="hidden">
+              <input type="hidden" name="utm_source" value="">
+              <input type="hidden" name="utm_medium" value="">
+              <input type="hidden" name="utm_term" value="">
+              <input type="hidden" name="utm_campaign" value="">
+              <input type="hidden" name="utm_content" value="">
+            </div>
+            <button class="btn subm" type="submit"><span>Участвовать бесплатно</span><img class="lazy" data-src="img/telegram.svg"></button>
+          </form>
+        </div>
+      </section>
+      <section class="section-compare section">
+        <div class="container compare__container">
+          <div class="block block-before">
+            <p class="block__title">ВЫ СЕЙЧАС</p>
+            <div class="block__icon"><img class="lazy" data-src="img/smile-before.png"></div>
+            <ul class="block__list">
+              <li>Хотите зарабатывать больше.</li>
+              <li>Понимаете, что IT — самое перспективное направление.</li>
+              <li>Не знаете, получится ли у вас и стоит ли тратить на это время.</li>
+              <li>В полной неопределенности: с чего начать и куда идти.</li>
+            </ul>
+          </div>
+          <div class="block block-after">
+            <p class="block__title">ВЫ ПОСЛЕ МАРАФОНА</p>
+            <div class="block__icon"><img class="lazy" data-src="img/smile-after.png"></div>
+            <ul class="block__list">
+              <li>Понимаете, что разработка — это не сложно.</li>
+              <li>Умеете писать базовый код.</li>
+              <li>Понимаете, нравится ли вам эта профессия и хотите ли продолжать в ней расти.</li>
+              <li>Уверены в своих силах. Проверили на марафоне — все получается.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section class="section-zp section">
+        <div class="container">
+          <h2>ВЫ МОЖЕТЕ СТАТЬ <br> ТОП-РАЗРАБОТЧИКОМ  <br>С ЗП <span>$2 500 УЖЕ ЧЕРЕЗ 2 ГОДА</span></h2>
+          <p class="subtitle">Нужно просто понять,  <span>как правильно расти</span>  <br> в этой профессии</p>
+          <div class="items">
+            <div class="item">
+              <div class="item__image"><img class="lazy" data-src="img/junior.png"></div>
+              <p class="item__title">JUNIOR</p>
+              <p class="item__zp">$300-<b>1000</b></p>
+              <p class="item__text">1-2 года</p>
+            </div>
+            <div class="item">
+              <div class="item__image"><img class="lazy" data-src="img/middle.png"></div>
+              <p class="item__title">MIDDLE</p>
+              <p class="item__zp">$1500-<b>2000</b></p>
+              <p class="item__text">2-3 года</p>
+            </div>
+            <div class="item">
+              <div class="item__image"><img class="lazy" data-src="img/senior.png"></div>
+              <p class="item__title">SENIOR</p>
+              <p class="item__zp">$2000-<b>4000</b></p>
+            </div>
+          </div>
+          <div class="block"><a class="block__video lazy" data-bg="img/video__bg.png" href="#modal-video" data-video="youtube" data-srcvideo="AOeaCqsL5Rc"><img class="video__decor-1 lazy" data-src="img/video__decor-1.svg"><img class="video__decor-2 lazy" data-src="img/video__decor-2.svg"><img class="video__decor-text lazy" data-src="img/video__decor-text.png"><img class="play lazy" data-src="img/play.svg"></a>
+            <p class="block__text">
+              <img class="lazy arr" data-src="img/arr.svg">
+              <span>У Игоря ЗП $2000+ в месяц</span> через 1,5 года после старта в профессии
+              
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="section-for section lazy" data-bg="img/for__bg.svg">
+        <div class="container">
+          <h2>ЭТОТ МАРАФОН <br>ДЛЯ ВАС, ЕСЛИ</h2>
+          <div class="items">
+            <div class="item">
+              <div class="item__icon"><img class="lazy" data-src="img/money.png"></div>
+              <p class="item__text">Уперлись в то, что в нынешней профессии некуда расти. По деньгам, в первую очередь.</p>
+            </div>
+            <div class="item">
+              <div class="item__icon"><img class="lazy" data-src="img/money-bug.png"></div>
+              <p class="item__text">В вашей IT-специальности высокая конкуренция, поэтому трудно найти работу даже на небольшую ЗП.</p>
+            </div>
+            <div class="item">
+              <div class="item__icon"><img class="lazy" data-src="img/smile.png"></div>
+              <p class="item__text">Чуть-чуть учили своими силами какой-то из языков программирования, но самому не зашло и забросили разработку.</p>
+            </div>
+            <div class="item">
+              <div class="item__icon"><img class="lazy" data-src="img/smile-2.png"></div>
+              <p class="item__text">Много лет назад вы ушли из IT в более хлебную тему. Хотите вернуться, но не получается: растеряли навыки, многое изменилось.</p>
+            </div>
+            <div class="item">
+              <div class="item__icon"><img class="lazy" data-src="img/foo.png"></div>
+              <p class="item__text">Ваш доход сейчас плавает. Заказы то есть, то нет. Хотите найти работу, которая будет приносить стабильно высокий доход.</p>
+            </div>
+            <div class="item">
+              <div class="item__icon"><img class="lazy" data-src="img/smile-4.png"></div>
+              <p class="item__text">Живете удаленно от города, поэтому сейчас важно, чтобы работа была в онлайне.</p>
+            </div>
+            <div class="item">
+              <div class="item__icon"><img class="lazy" data-src="img/smile-5.png"></div>
+              <p class="item__text">Вы уже много лет в профессии. Дошли до того этапа, когда скучно, а окружение в какой-то мере стало противным. Смотрите по сторонам и думаете, с чего начать.</p>
+            </div>
+          </div><a class="btn btn-anchor" href="#form"><span>Хочу пройти марафон</span><img class="lazy" data-src="img/telegram.svg"></a>
+        </div>
+      </section>
+      <section class="section-steps section">
+        <div class="container">
+          <h2>ЧТО СДЕЛАЕТЕ <br> НА МАРАФОНЕ</h2>
+          <div class="steps"><img class="steps__decor decor-1" src="img/dots-decor.svg"><img class="steps__decor decor-2" src="img/dots-decor.svg">
+            <div class="step">
+              <p class="step__title">ШАГ 1</p>
+              <div class="step__image"><img class="lazy" data-src="img/step-1.png"></div>
+              <p class="step__text">Настроите окружение разработчика, чтобы начать писать код.</p>
+            </div>
+            <div class="step">
+              <p class="step__title">ШАГ 2</p>
+              <div class="step__image"><img class="lazy" data-src="img/step-2.png"></div>
+              <p class="step__text">Изучите синтаксис PHP и поработаете в профессиональном редакторе кода (IDE).</p>
+            </div>
+            <div class="step">
+              <p class="step__title">ШАГ 3</p>
+              <div class="step__image"><img class="lazy" data-src="img/step-3.png"></div>
+              <p class="step__text">Научитесь запускать веб-сервер, видеть ошибки и устранять их.</p>
+            </div>
+            <div class="step">
+              <p class="step__title">ШАГ 4</p>
+              <div class="step__image"><img class="lazy" data-src="img/step-4.png"></div>
+              <p class="step__text">Напишете <br>свое первое <br>веб-приложение</p>
+            </div>
+          </div>
+          <p class="text">Начнем?</p>
+          <div class="arr"><img class="lazy" data-src="img/arr__down.png"></div><a class="btn btn-anchor" href="#form"><span>Подключиться к марафону</span><img class="lazy" data-src="img/telegram.svg"></a>
+        </div>
+      </section>
+      <section class="section-menthor section" style="display: none;">
+        <div class="container">
+          <h2 class="white">ПОЧЕМУ ВСЕ <br> ПОЛУЧИТСЯ</h2>
+          <div class="menthor">
+            <div class="menthor__image"><img class="decor decor-1 lazy" data-src="img/menthor__decor.svg"><img class="decor decor-2 lazy" data-src="img/menthor__decor2.svg"><img class="lazy image" data-src="img/menthor__image.png"></div>
+            <p class="menthor__text"><b><span>#</span>МЕНТОР</b><br> помогает вам 24/7</p>
+          </div>
+          <p class="text">Это самая важная <br> часть марафона!</p>
+        </div>
+      </section>
+      <section class="section-how section" style="display: none">
+        <div class="container">
+          <div class="block">
+            <div class="block__image">
+              <div class="video-wrapper">
+                <div class="iphone-border lazy" data-bg="img/device.svg"></div>
+                <video class="video" autoplay loop muted playsinline>
+                  <source src="video.mp4" type="video/mp4">
+                </video>
+              </div><img class="decor lazy" data-src="img/how__decor.svg">
+            </div>
+            <p class="block__text">
+              Ментор проверяет ваши Д/З, отвечает на вопросы, подсказывает решения. Вы идете вперед <span>в 10 раз быстрее</span>, чем когда просто смотрите туториалы.
+              <img class='lazy arr' data-src="img/arr-2.png">
+              
+            </p>
+          </div>
+          <h2> КАК ПРОХОДИТ <br> МАРАФОН</h2>
+          <div class="online"><img class="lazy bg" data-src="img/online__bg.svg"><img class="decor decor-1 lazy" data-src="img/menthor__decor.svg"><img class="decor decor-2 lazy" data-src="img/menthor__decor.svg">
+            <p class="online__text">Онлайн | 7 дней</p>
+            <p class="online__text red">Онлайн | 7 дней</p>
+            <p class="online__text">Онлайн | 7 дней</p>
+          </div>
+          <div class="items">
+            <div class="item">
+              <p class="item__title">ВИДЕОУРОК</p>
+              <div class="item__image"><img class="lazy" data-src="img/how-item-1.svg"></div>
+              <p class="item__text">10 минут</p>
+            </div>
+            <div class="item">
+              <p class="item__title">ДОМАШКА</p>
+              <div class="item__image"><img class="lazy" data-src="img/how-item-2.png"></div>
+              <p class="item__text">от 2-х часов в день</p>
+            </div>
+            <div class="item">
+              <p class="item__title">ОБРАТНАЯ СВЯЗЬ 24/7</p>
+              <div class="item__image"><img class="lazy" data-src="img/how-item-3.png"></div>
+              <p class="item__text">по Д/З от ментора</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section-speaker section" style="display: none">
+        <div class="container">
+          <h2 class="white">ПРЕПОДАЕТ И МЕНТОРИТ <br>НА МАРАФОНЕ</h2>
+          <div class="speaker">
+            <div class="speaker__header">
+              <p class="speaker__name"><span>#</span>Андрей Болонин</p>
+              <p class="speaker__prof">Основатель PHP School</p>
+              <p class="speaker__citate">Учим только тому, в чем у нас есть 100% опыт</p>
+            </div>
+            <div class="speaker__photo"><img class="bolonin lazy" src="img/bolonin.png"><img class="nouts lazy" src="img/nouts.png"><img class="decor decor-1 lazy" data-src="img/menthor__decor.svg"><img class="decor decor-2 lazy" data-src="img/menthor__decor.svg"></div>
+            <ul class="speaker__info">
+              <li>Более <b>10 лет</b> в веб-разработке</li>
+              <li>Обучил <b>100+</b> студентов с нуля</li>
+              <li>Помог заработать более <br> <b>250 000$</b> студентам PHP School</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section class="section-reviews section">
+        <div class="container">
+          <h2>ЧТО ГОВОРЯТ О СВОИХ РЕЗУЛЬТАТАХ <br>УЧЕНИКИ PHP SCHOOL</h2>
+          <div class="reviews"><a class="reviews__video lazy" data-bg="img/reviews__bg.png" href="#modal-video" data-video="youtube" data-srcvideo="zefA8SbIE78"><img class="play lazy" data-src="img/play.svg"></a>
+            <div class="reviews__text">
+              <b>Посмотрите видео.<br> Это всего 2 минуты.</b>
+              но сразу понятно, как быстро и чего можно достичь в разработке
+              <img class='lazy arr' data-src="img/arr-2.png">
+              
+            </div>
+          </div>
+        </div>
+      </section><a name="form"></a>
+      <section class="section-last section">
+        <div class="container">
+          <p class="start">СТАРТ <?php $date = new DateTime();  echo $date->format('d'); ?> <?php setlocale(LC_ALL, 'ru_RU.UTF-8'); echo strftime('%B', $date->getTimestamp()); ?> | ОНЛАЙН</p>
+          <h2 class="title white">КАК СТАТЬ РАЗРАБОТЧИКОМ <br>УЖЕ <span>ЧЕРЕЗ 3 МЕСЯЦА</span></h2>
+          <p class="subtitle">Просто попробуйте и все получится</p>
+          <form class="form" id="form2" accept-charset="utf-8" onsubmit="" action="phpschool.php" method="post"><img class="lazy form__decor-1" data-src="img/form__decor-1.svg"><img class="lazy form__decor-2" data-src="img/form__decor-1.svg">
+            <p class="form__title">Забронируйте своё<br> место на марафоне</p>
+            <label class="input-wrap"><span>Ваше имя</span>
+              <input class="name" name="name" type="text" placeholder="Иван" required="">
+            </label>
+            <label class="input-wrap"><span>Ваш email</span>
+              <input class="email" name="email" type="email" placeholder="example@mail.com" required="">
+            </label>
+            <label class="input-wrap"><span>Ваш телефон</span>
+              <input class="phone" id="phone" name="phone" type="text" required="">
+            </label>
+            <div class="hidden">
+              <input type="hidden" name="utm_source" value="">
+              <input type="hidden" name="utm_medium" value="">
+              <input type="hidden" name="utm_term" value="">
+              <input type="hidden" name="utm_campaign" value="">
+              <input type="hidden" name="utm_content" value="">
+            </div>
+            <button class="btn subm" type="submit"><span>Участвовать бесплатно</span><img class="lazy" data-src="img/telegram.svg"></button>
+          </form>
+          <div class="bonus">
+            <div class="bonus__icon"><img class="lazy" data-src="img/gift.svg"></div>
+            <p class="bonus__text">+ отправим вам <b>словарь терминов профессиональной веб-разработки</b></p>
+          </div>
+        </div>
+      </section>
+      <!-- HIDDEN ELEMENTS (MODALS)-->
+      <div class="modal-overlay" id="modal-video">
+        <div class="container">
+          <div class="modal-content">
+            <div class="close-button"></div>
+            <div class="video">
+              <div id="video-popup"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- END HIDDEN ELEMENTS (MODALS)-->
+    </div>
+    <script src="js/libs.min.js"></script>
+    <script src="js/intlTelInput.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanilla-lazyload@17.1.0/dist/lazyload.min.js"></script>
+    <script src="https://geniusmarketing.me/zoho/zohoNewDeal.js"></script>
+    <script src="js/common.js"></script>
+
+    <!-- Facebook Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+            n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+        n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+            document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '873717436059713');
+    fbq('track', 'PageView');
+</script>
+    <noscript><img height="1" width="1" style="display:none"
+                   src="https://www.facebook.com/tr?id=873717436059713&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- DO NOT MODIFY -->
+    <!-- End Facebook Pixel Code -->
+  </body>
+</html>
